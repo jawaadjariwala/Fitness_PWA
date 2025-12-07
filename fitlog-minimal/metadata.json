@@ -1,0 +1,5 @@
+{
+  "name": "FitLog Minimal",
+  "description": "A minimalist, iOS-optimized workout and calorie tracker using Firebase Firestore.",
+  "requestFramePermissions": []
+}
